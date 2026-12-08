@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260" height="56" viewBox="0 0 260 56" role="img">
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="r"><rect x="1" y="1" width="258" height="54" rx="28"/></clipPath></defs>
+<rect x="1" y="1" width="258" height="54" rx="28" fill="#0a1020" stroke="#19e6ff" stroke-width="2"/>
+<g clip-path="url(#r)"><rect x="-80" y="0" width="70" height="56" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-120;340" dur="3.6s" repeatCount="indefinite"/></rect></g>
+<text x="130" y="26" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="16" fill="#fff" letter-spacing="1">PORTFOLIO</text>
+<text x="130" y="43" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#19e6ff" letter-spacing="2">PHANTOMECHO.VERCEL.APP</text>
+</svg>
