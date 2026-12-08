@@ -26,11 +26,19 @@ Junior software engineer crafting high-performance web applications. From concep
 
 <img src="assets/divider.svg" width="880" alt=""/>
 
+<img src="assets/terminal.svg" width="880" alt="About Tiaan"/>
+
+<img src="assets/focus.svg" width="880" alt="Focus areas"/>
+
 <img src="assets/languages.svg" width="880" alt="Languages: C#, Java, Python, JavaScript, TypeScript, Node.js, React, Next.js, Kotlin, Dart, Swift, Lua, Bash, SQL, HTML, CSS"/>
 
 <img src="assets/tools.svg" width="880" alt="Tools: .NET, Flutter, Docker, Git, GitHub, Linux, PostgreSQL, SQL Server, Azure DevOps, Supabase, Firebase, Vercel, Vite, Three.js, WebGPU, GSAP, Leaflet, HTMX, PWA, VirtualBox"/>
 
 <img src="assets/learning.svg" width="880" alt="Currently learning Rust"/>
+
+<img src="assets/journey.svg" width="880" alt="Journey timeline"/>
+
+<img src="assets/github.svg" width="880" alt="GitHub snapshot"/>
 
 <img src="assets/divider.svg" width="880" alt=""/>
 
